@@ -70,7 +70,7 @@ No duplication: profile.md holds CORE info; siblings hold expansion only.
 
 <!-- expected
 Who decides, written under the goal. Cite each line. A job title alone is not
-evidence. When the evidence does not say, write Unresolved and return the question.
+evidence. When the evidence does not say, write Unresolved and add the question to open-questions.md.
 
 - **Sponsor:** <Person>, <role link>: whose priority this goal is, and who can tell the affected teams their work is changing. <citation> | Unresolved
 - **Must agree:** <Person> on <area>: signs off on any change there. <citation> | No one else

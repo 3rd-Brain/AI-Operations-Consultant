@@ -4,13 +4,16 @@ Used by the evidence intake lead and its specialists. It covers four kinds of ev
 
 | Kind | Cite by | What it can show | What it cannot show on its own |
 |---|---|---|---|
-| Meeting transcript | Line numbers in the saved file, plus a short quote | What people said: reports, requests, decisions, current practice as described | That something happens as described; that an idea is approved |
-| SOP or other document | Page, heading or section, slide, or sheet and cell, plus a short quote | The documented process or rule, and when it was written | That people follow it today |
+| Meeting transcript | A link to the saved file with its line range (`#L120-L124`), plus a short quote from those lines | What people said: reports, requests, decisions, current practice as described | That something happens as described; that an idea is approved |
+| SOP or other document | A link to the saved file with its heading anchor, or its line range when it has no headings; for an upload, its page, slide, or sheet and cell; plus a short quote | The documented process or rule, and when it was written | That people follow it today |
 | Data log or export | Sheet and cell, or the report's heading, plus the figure, its case count, and the time window | What the system recorded: volumes, timing, steps that actually ran | Why it happened, or anything outside the window or the sample |
 | Builder's completion report | The report's heading, plus a short quote; a test run by its name | What the builder says was built, where it runs, and what their tests showed | That the client accepts it, that people now work that way, or that it holds up beyond the runs shown |
 
+The link forms are in `references/governance-evidence-fidelity.md`, under Citations; the server checks them at every save.
+
 ## Meeting transcripts
 
+- Read the saved transcript with its line numbers (`read_document` with `line_numbers: true`), and cite each statement with a link to its lines and a short quote: `[2026-10-22 sync](../meetings/2026-10-22-sync.md#L120-L124) "Orders come in by email."` Who said it goes in the prose; a speaker and a time without the link is not a citation.
 - A speaker's statement is reported evidence, not an observation. Keep who said it.
 - In an interview, an answer about how often, how long, or what something costs is that person's report. Keep their words and hedges ("maybe twice a week"); two people's answers stay two answers.
 - A request, idea, or "let's put that on the roadmap" is a proposal. A decision needs someone with the authority choosing one option.

@@ -44,4 +44,5 @@ From the Digital Operations Playbook workbook (`references/playbook/workbook.md`
 
 ## Handing over
 
-- A named business owner takes ownership of the new way after launch, with a sign-off ([UK benefits management guide](https://apm.org.uk/media/5csnk4oe/guideforeffectivebenefitsmanagementinmajorprojects.pdf#page=40)). In the method that is the Project owner.
+- A named business owner takes ownership of the new way after launch, with a sign-off ([UK benefits management guide](https://apm.org.uk/media/5csnk4oe/guideforeffectivebenefitsmanagementinmajorprojects.pdf#page=40)). In the method that is the Project owner, who decides and accepts delivery.
+- Day-to-day running is a separate slot: whoever runs the change day to day once live (often the implementer or Project owner, or a champion or another team member, with a backup) handles routine use and gets problems to whoever fixes them once the builder moves to a support period or completes a full handover.

@@ -19,14 +19,18 @@ Never upgrade reported material to observed, an inference to fact, a recommendat
 
 Cite the exact source for every consequential, disputed, regulated, or evidence-sensitive statement, in place in the prose. A citation is one hop from statement to source, readable by a human and an agent alike. Ordinary explanatory prose does not need a citation merely to satisfy a validator.
 
-- **Internal library files** — meetings, messages, SOPs, uploads saved into the library, prior artifacts — are cited directly with a Markdown link relative to the citing file plus heading anchor, such as from `workflows/<slug>.md`: `[2026-07-01 ops meeting](../meetings/2026-07-01-ops.md#pricing-decision)`. Never wrap an internal library file in an evidence artifact; wrapper indirection adds a hop and hides the section.
+- **Internal library files** — meetings, messages, SOPs, uploads saved into the library, prior artifacts — are cited directly with a Markdown link relative to the citing file. The link's `#` part points at the passage, in one of two forms:
+  - **A file with headings** (an SOP, a note, an artifact): the heading anchor, such as from `workflows/<slug>.md`: `[2026-07-01 ops meeting](../meetings/2026-07-01-ops.md#pricing-decision)`.
+  - **A file without headings to point at** (a call transcript, a chat export, a long message): the line range in the saved file, `#L<first>-L<last>` (or `#L<n>` for one line), followed by a short quote from those lines in double quotes: `[2026-10-22 sync](../meetings/2026-10-22-sync.md#L120-L124) "Orders come in by email, then we retype them."` Mark a cut in the quote with an ellipsis. Take the numbers from `read_document` with `line_numbers: true`, never by counting.
+
+  A speaker, date, or timestamp without the link is not a citation: keep who said it in the prose, and link the lines that say it. Never wrap an internal library file in an evidence artifact; wrapper indirection adds a hop and hides the section.
 - **External sources** — web pages, outside documents, point-in-time system observations — are content that can vanish or change. Save one evidence wrapper per material source before synthesis, preserving the captured content unchanged, and cite the wrapper file itself, with no heading anchor: `[evidence:vendor-docs](../evidence/vendor-docs.md)`.
 
 Do not hide consequential or disputed conclusions in uncited prose. Cite the narrowest section that supports the statement. Preserve attribution. If support is stale, contested, low quality, or contradictory, keep the statement's category and report the concern.
 
 ## Two checks, two owners
 
-- **The server's checks at every save** prove citation form: every cited path resolves inside the library and every heading anchor resolves in its target file. Structural failures come back as the save's findings.
+- **The server's checks at every save** prove citation form: every cited path resolves inside the library, every heading anchor resolves in its target file, and every line range lies within its target file. A quote after a line range that is not in those lines is flagged as advisory. Structural failures come back as the save's findings.
 - **The citation-checker specialist** proves citation meaning at the end of a chain that wrote cited artifacts: it reads each citing statement against the cited passage and returns unsupported, misattributed, overstated, or unverifiable citations as findings for orchestrator and user judgment. The server's checks never decide consulting meaning.
 
 The checker never rewrites an artifact — a verifier that repairs marks its own homework. The orchestrator owns the repair: a mechanical break (moved file, renamed heading) it fixes directly; a citation that fails on meaning routes back to the specialist that owns the citing artifact, which weakens the statement to what the source supports, cites the right source, or removes the conclusion — with the user deciding when the conclusion is consequential.

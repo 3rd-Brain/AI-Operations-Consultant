@@ -30,7 +30,7 @@ evidence:
 Evidence wrappers are for EXTERNAL sources only — web pages, outside documents, and
 point-in-time observations of live systems, whose content can vanish or change. An
 internal library file is cited directly with a path relative to the citing file and a
-heading anchor, never wrapped. Preserve captured content unchanged.
+heading anchor (or, without headings, a line range and a short quote), never wrapped. Preserve captured content unchanged.
 -->
 
 ## Source

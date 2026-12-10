@@ -42,6 +42,7 @@ roadmap:
 - **Depends on:** <Material prerequisite, if any>
 - **Done when:** <One concise business success signal>
 - **Owner:** <Supported role or unresolved ownership gap>
+- **Runs it day to day:** <Proposed person or role who runs it day to day once live, or unresolved gap>
 
 <Repeat only for the smallest coherent set of proposed Projects. Candidates remain Markdown until individually approved.>
 

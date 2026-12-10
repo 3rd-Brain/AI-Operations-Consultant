@@ -174,7 +174,7 @@ Save only {{roadmap_path}} to library {{output_root}} with one `save_documents` 
 Projects may cover organizational change, training, process redesign, integration or configuration, automation, internal tools, AI capabilities, or another bounded operating change. People → Process → Tools still governs the internal move even when a Project title emphasizes only one part. Do not make documentation cleanup, template completion, an unanswered question, or an isolated technical task into a business Project unless it belongs inside a larger operating change.
 
 
-Each candidate states its business objective, what changes, goal trace, relevant operating lens, material dependencies, observable Done when signal, and supported owner or explicit ownership gap. Do not invent owners, vendors, budgets, timelines, evidence, benefits, or approved priority.
+Each candidate states its business objective, what changes, goal trace, relevant operating lens, material dependencies, observable Done when signal, supported owner (who decides) or explicit ownership gap, and who you propose runs it day to day once live (often the implementer or Project owner, or a champion or another team member) or the gap as a question. Do not invent owners, vendors, budgets, timelines, evidence, benefits, or approved priority.
 
 A candidate card is approval-sized: it must not carry stack choices, tool or vendor names, integration mechanics, SLAs, or configuration detail. Naming an existing system is fine when the business change is about that system; specifying how to wire it is Scope content and premature everywhere in a Roadmap.
 

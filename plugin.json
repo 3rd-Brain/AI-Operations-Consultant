@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fde-app",
-  "version": "4.9.2",
+  "version": "4.9.7",
   "description": "FDE App, a Forward Deployed Engineer in your own Claude or Codex: map how a company really runs, rank what slows it down, and plan, value, and roll out improvements.",
   "author": {
     "name": "Digital Operations Institute",
     "email": "michael@3rdbrain.co",
     "url": "https://digitaloperationsinstitute.com"
   },
-  "homepage": "https://fdeapp.digitaloperationsinstitute.com/welcome",
+  "homepage": "https://fdeapp.digitaloperationsinstitute.com",
   "repository": "https://github.com/3rd-Brain/AI-Operations-Consultant",
   "license": "LicenseRef-FDE-App-License",
   "keywords": [
@@ -34,7 +34,7 @@
         "developerName": "Digital Operations Institute",
         "category": "Business & Operations",
         "capabilities": [],
-        "websiteURL": "https://fdeapp.digitaloperationsinstitute.com/welcome",
+        "websiteURL": "https://fdeapp.digitaloperationsinstitute.com",
         "supportURL": "https://fdeapp.digitaloperationsinstitute.com/support",
         "privacyPolicyURL": "https://fdeapp.digitaloperationsinstitute.com/privacy",
         "termsOfServiceURL": "https://fdeapp.digitaloperationsinstitute.com/terms",
@@ -48,7 +48,7 @@
         "logo": "./assets/logo.png"
       },
       "publication": {
-        "release_notes": "FDE App 4.9.2: consult, plus start, map, plan, scope, and help to begin in the right place."
+        "release_notes": "FDE App 4.9.7: consult, plus start, map, plan, scope, and help to begin in the right place."
       },
       "review": {
         "commerce": false,

@@ -51,7 +51,7 @@ Run every check before handover. Each is one of the Scope's acceptance criteria.
 
 ## Changes and problems
 
-Do not edit the installed copy. Send changes and problems to <the consultant or owner and how to reach them>; the copy in the client library is the one that changes.
+Do not edit the installed copy. Send changes and problems to <who runs it day to day, their backup, and how a problem reaches them and whoever fixes it during a support period or after full handover>; the copy in the client library is the one that changes.
 
 ## Hand back
 

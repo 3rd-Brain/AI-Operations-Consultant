@@ -74,7 +74,7 @@ In the skill's words: "`open-questions.md` is the concise active worklist of eve
   - `answered`: the evidence settles it. Propose removing it, and say where the answer belongs (the document and the words). Settled means someone with the say answered it, not that the topic came up.
   - `narrowed`: the evidence answers part of it. Propose rewriting it to what is still open, with the lines that answered the rest.
   - `unchanged`.
-- A new question only if not knowing the answer blocks library or planning work. Write it in the register's line format: "<question> — ask <who can answer it>; blocks <what it blocks>; answer lands in <artifact or Decision>". Return new questions; do not add them to the register.
+- A new question only if not knowing the answer blocks library or planning work. Write it in the register's line format: "<question> — ask <who can answer it>; blocks <what it blocks>; answer lands in <artifact or Decision>". Return new questions; the lead adds them to the register.
 - Not a question: a clarification of the evidence itself, something answered later in the evidence, curiosity, or anything about tasks.
 
 ### Your documents

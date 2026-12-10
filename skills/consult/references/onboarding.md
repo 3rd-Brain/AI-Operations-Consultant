@@ -16,7 +16,7 @@ FDE App documents how a company really runs, from conversations, documents, and 
 2. **Start from what they already have.** Ask for the first evidence in this order, with one line on what each gives them, and take whatever arrives first:
    1. A few sentences on the business and the one result they want from this work: the company profile.
    2. A recorded conversation with the owner or the person who runs a workflow (a call transcript from Fireflies, Zoom, or similar): the fastest way to map how work really runs.
-   3. Documents they already have, such as SOPs, checklists, or onboarding guides.
+   3. Documents they already have, such as SOPs, checklists, or onboarding guides. Files on their computer, PDF, Word, PowerPoint, and Excel included, go in without retyping where commands run (Claude Code, Codex).
    4. An export or report from the system the work lives in (a CRM, ticketing, or project tool): real case counts and times, as the system recorded them.
    Never write a password or key into a document.
 3. **Do something useful at once.** As soon as anything arrives, run the matching chain (Company, or Evidence intake) and show what it found. Do not front-load questions; follow the question policy.

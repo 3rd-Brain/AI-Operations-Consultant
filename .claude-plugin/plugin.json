@@ -1,13 +1,32 @@
 {
   "name": "fde-app",
   "displayName": "FDE App",
-  "version": "4.9.2",
-  "description": "FDE App, a Forward Deployed Engineer in your own Claude or Codex: map how a company really runs, rank what slows it down, and plan, value, and roll out improvements.",
+  "version": "4.9.7",
+  "description": "FDE App works like a Forward Deployed Engineer inside your company: it documents how your company really runs, then ranks what slows it down and plans what to change.",
   "author": {
     "name": "Digital Operations Institute",
     "email": "michael@3rdbrain.co",
     "url": "https://digitaloperationsinstitute.com"
   },
-  "homepage": "https://fdeapp.digitaloperationsinstitute.com/welcome",
-  "privacyPolicyUrl": "https://fdeapp.digitaloperationsinstitute.com/privacy"
+  "homepage": "https://fdeapp.digitaloperationsinstitute.com",
+  "repository": "https://github.com/3rd-Brain/AI-Operations-Consultant",
+  "keywords": [
+    "SOP",
+    "SOPs",
+    "workflow",
+    "workflows",
+    "automation",
+    "automations",
+    "process documentation",
+    "workflow mapping",
+    "bottlenecks",
+    "what to automate",
+    "AI implementation",
+    "business operations"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://github.com/3rd-Brain/AI-Operations-Consultant#readme",
+  "supportUrl": "https://fdeapp.digitaloperationsinstitute.com/support",
+  "privacyPolicyUrl": "https://fdeapp.digitaloperationsinstitute.com/privacy",
+  "termsOfServiceUrl": "https://fdeapp.digitaloperationsinstitute.com/terms"
 }

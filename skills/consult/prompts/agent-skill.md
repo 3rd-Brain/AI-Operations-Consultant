@@ -35,6 +35,7 @@ Fill {{guide_path}} from its template. It tells the deployer how to stand up thi
 - **Knowledge** says how the agent reads the library, as the Scope says: a copy downloaded from the FDE App web app, or the FDE App connector's `read_document`, read-only. The connector's sign-in is a credential like any other.
 - **Credential exposure is required.** For each credential or inbox: create it with only the access the Scope allows, store it where the runtime keeps secrets, and prove each limit holds: try one thing the agent must not do alone and show it stops for a person.
 - Acceptance checks are the Scope's acceptance criteria, one check each, with how to run it on this runtime and the result that passes, naming the must it delivers when the Scope says so. Add no criteria and drop none; a criterion that cannot be checked on this runtime is a question.
+- **Changes and problems** names who runs the agent day to day (from the parent Project, or an open question if Unresolved), their backup, and how a problem reaches them and whoever fixes it during a support period or after full handover.
 - The hand-back points at the completion report paragraph under the Scope's Acceptance criteria. Link it; do not restate it. The report comes back to the consultant, and delivery is complete only when the client accepts it.
 
 ## Work

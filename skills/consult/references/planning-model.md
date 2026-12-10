@@ -47,6 +47,7 @@ A proposal stays a proposal until the person who holds the step confirms it in t
 - When the sponsor or owner is Unresolved, the step stays a proposal and who decides is a question.
 - When a Scope is approved, each metric its Project links that has no Baseline is flagged, and so is a Scope with AI in it that has no approved Eval plan. The flags do not block the approval.
 - In an owner-run business, the owner usually holds every row.
+- Who runs the change day to day once live is a separate slot from the Project owner (recorded on the Roadmap card, in Project Stakeholders, and in Rollout): often the Project owner or the implementer, or a champion or another team member.
 
 ## Lifecycle states and transitions
 
@@ -56,8 +57,8 @@ A transition is a deliberate orchestrator action, never automated from child sta
 
 1. Require an approval for the target state that meets the Approvals rules in `SKILL.md`: the holder's own words, or their words quoted with location from a saved source.
 2. Confirm the move does not imply an adjacent approval or execution authorization.
-3. Move the artifact between lifecycle folders in one `save_documents` call with `moves`, together with the link updates.
-4. Update relative Markdown links affected by the move.
+3. Move the artifact between lifecycle folders in one `save_documents` call with `moves`; the server rewrites the links to it.
+4. Check `not_relinked` in the move response for any citing document the server could not update.
 5. Preserve stable artifact IDs and direct YAML relationships.
 6. Record consequential approval rationale as a Decision artifact when warranted.
 7. Check the findings the save returned; `list_versions` shows the change.

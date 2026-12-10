@@ -46,7 +46,7 @@ yet known. Write nothing about a person you would not show them: no labels such 
 
 | Person | Role | Stake in this change | What they've said about it |
 |---|---|---|---|
-| <Person> | <role link> | <Decides (Project owner); Must agree, on what; Decides what counts as correct (eval plan); or Daily work changes, and how> | "<Their words>" <citation> (<supports, has concerns, opposes, or not yet known>) |
+| <Person> | <role link> | <Decides (Project owner); Runs it day to day; Must agree, on what; Decides what counts as correct (eval plan); or Daily work changes, and how> | "<Their words>" <citation> (<supports, has concerns, opposes, or not yet known>) |
 
 When no row says Must agree, write a Must agree line under the table: No one else,
 or Unresolved (and return the question).
@@ -124,8 +124,9 @@ flowchart TD
 Add a Value section once the Future state is confirmed. prompts/value.md writes it
 from the targets, baselines, Step sort, and the hourly rates the client gave, and
 updates it when a Scope sets its running cost. Hours come first; dollars only at a
-rate the client gave. Hours times a rate is capacity value until the owner says what
-the freed time goes to. Staff checking time is shown, not subtracted.
+rate the client gave. Hours times a rate is capacity value until the freed time cuts
+a cost or avoids a hire; only then is it called a saving. Staff checking time is shown,
+not subtracted.
 
 ## Value
 
@@ -163,7 +164,8 @@ the builder carry it out.
 
 - **Encouraging use:** <The few tactics that fit this team, and why>
 - **Going live:** <As few steps as the risk allows, what must be true for each, and who says go>
-- **Early support:** <Who people go to first, and how a problem reaches the builder>
+- **Early support:** <Who people go to first in the early weeks, and how a problem reaches the builder>
+- **Runs it day to day:** <Who runs the change day to day once live and their backup, and how a problem reaches them and whoever fixes it during a support period or after full handover>
 - **Is it used?** <The share of work done by hand, with help, or fully automated, and where that is read; monitoring only when the client agrees>
 - **Old way stops:** <When, who says so, and the fallback if the new way fails>
 -->

@@ -1,4 +1,4 @@
-![version](https://img.shields.io/badge/version-4.9.2-blue) ![license](https://img.shields.io/badge/license-FDE%20App%20License-lightgrey) ![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-orange) ![Codex](https://img.shields.io/badge/Codex-compatible-green) ![Cowork](https://img.shields.io/badge/Cowork-compatible-purple)
+![version](https://img.shields.io/badge/version-4.9.7-blue) ![license](https://img.shields.io/badge/license-FDE%20App%20License-lightgrey) ![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-orange) ![Codex](https://img.shields.io/badge/Codex-compatible-green) ![Cowork](https://img.shields.io/badge/Cowork-compatible-purple)
 
 [Install](#install) · [Who it's for](#who-its-for) · [How it works](#how-it-works) · [Methodology](#methodology) · [Support](#support)
 
@@ -130,7 +130,7 @@ When Antigravity asks, sign in with the email you use for FDE App.
 
 ## Updating
 
-Download the new version from https://fdeapp.digitaloperationsinstitute.com/welcome. In Claude Code, unzip it over the same folder and run `/reload-plugins`. In Codex, unzip it over the same folder, run `codex plugin remove fde-app@fde-app` and `codex plugin add fde-app@fde-app`, and start a new session. In Cowork and claude.ai, upload the new zip.
+Download the new version from https://fdeapp.digitaloperationsinstitute.com/getting-started. In Claude Code, unzip it over the same folder and run `/reload-plugins`. In Codex, unzip it over the same folder, run `codex plugin remove fde-app@fde-app` and `codex plugin add fde-app@fde-app`, and start a new session. In Cowork and claude.ai, upload the new zip.
 
 ## Support
 
