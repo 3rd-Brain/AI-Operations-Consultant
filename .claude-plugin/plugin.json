@@ -1,7 +1,7 @@
 {
   "name": "fde-app",
   "displayName": "FDE App",
-  "version": "4.9.7",
+  "version": "4.9.8",
   "description": "FDE App works like a Forward Deployed Engineer inside your company: it documents how your company really runs, then ranks what slows it down and plans what to change.",
   "author": {
     "name": "Digital Operations Institute",
@@ -24,7 +24,7 @@
     "AI implementation",
     "business operations"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/3rd-Brain/AI-Operations-Consultant#readme",
   "supportUrl": "https://fdeapp.digitaloperationsinstitute.com/support",
   "privacyPolicyUrl": "https://fdeapp.digitaloperationsinstitute.com/privacy",
